@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio of Chodagiri Bala Narasimha Murthy: Computer Science graduate exploring cybersecurity, AI security, machine learning and software development.">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Bala Narasimha Murthy | Cybersecurity &amp; AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one wide column. The name opens the page, a signal-to-image figure sits beside the intro,
+   the project pipeline is the centerpiece, and the remaining sections are quiet label-and-content rows. */
+:root {
+  --bg: #EDF0F5;
+  --surface: #FFFFFF;
+  --ink: #0E1A2B;
+  --muted: #53617A;
+  --line: #D3DAE6;
+  --accent: #1F4AB8;
+  --accent-ink: #FFFFFF;
+  --sun: #E0A020;
+  --sun-text: #8A5A00;
+  --font-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0A111E;
+    --surface: #111B2E;
+    --ink: #E8EEF8;
+    --muted: #9AA8C2;
+    --line: #223049;
+    --accent: #7EA1FF;
+    --accent-ink: #0A111E;
+    --sun: #F2B53A;
+    --sun-text: #F2B53A;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0A111E;
+  --surface: #111B2E;
+  --ink: #E8EEF8;
+  --muted: #9AA8C2;
+  --line: #223049;
+  --accent: #7EA1FF;
+  --accent-ink: #0A111E;
+  --sun: #F2B53A;
+  --sun-text: #F2B53A;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  padding-block: clamp(20px, 4vw, 48px) 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+p { margin: 0; max-width: 62ch; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.wrap {
+  max-width: 1040px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(48px, 8vw, 96px);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Top bar */
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+.top nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.top a { text-decoration: none; color: var(--muted); }
+.top a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+
+/* Hero */
+.hero { display: flex; flex-direction: column; gap: clamp(24px, 4vw, 44px); }
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.1rem, 7.2vw, 4.4rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px clamp(24px, 5vw, 64px);
+  align-items: start;
+}
+.intro { display: flex; flex-direction: column; gap: 18px; }
+.lead {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.25rem, 2.6vw, 1.6rem);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.intro p:not(.lead) { color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 6px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+  font: 600 0.95rem var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background: var(--surface); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.primary:hover { filter: brightness(1.08); }
+
+.signal {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.signal svg { display: block; width: 100%; height: auto; }
+.signal figcaption { font-family: var(--font-mono); font-size: 0.74rem; line-height: 1.5; color: var(--muted); }
+
+/* Sections */
+.sec {
+  display: grid;
+  grid-template-columns: minmax(0, 180px) minmax(0, 1fr);
+  gap: 20px 48px;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+.sec > h2 {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-top: 6px;
+}
+.sec-body { min-width: 0; display: flex; flex-direction: column; gap: 28px; }
+
+/* Skills */
+.areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.area {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.4rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  padding: 16px 16px 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.chips-label { margin-bottom: 10px; }
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+/* Tech stack */
+.tech { margin: 0; }
+.tech-row {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 8px 24px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: baseline;
+}
+.tech-row:first-child { padding-top: 0; }
+.tech dt { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.tech dd { margin: 0; min-width: 0; }
+
+/* Project */
+.proj-head { display: flex; flex-direction: column; gap: 8px; }
+.proj-head h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 3.4vw, 2.2rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+.pipe { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  min-width: 0;
+}
+.step .k { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.step strong { font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; line-height: 1.2; }
+.step span:last-child { font-size: 0.88rem; color: var(--muted); line-height: 1.45; }
+.step:not(:last-child)::after {
+  content: "\2192";
+  position: absolute;
+  right: -21px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+.bullets { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; max-width: 68ch; }
+.bullets li { position: relative; padding-left: 20px; }
+.bullets li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 7px; height: 7px; background: var(--accent); }
+
+/* Education */
+.edu { list-style: none; margin: 0; padding: 0; }
+.edu li {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) auto;
+  gap: 4px 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.edu li:first-child { padding-top: 0; }
+.edu .yrs { font-family: var(--font-mono); font-size: 0.85rem; color: var(--muted); padding-top: 4px; font-variant-numeric: tabular-nums; }
+.edu h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; line-height: 1.25; }
+.edu p { color: var(--muted); }
+.edu .score { font-family: var(--font-mono); font-size: 0.9rem; font-weight: 500; padding-top: 4px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* Leadership */
+.stack { display: flex; flex-direction: column; }
+.stack article { display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.stack article:first-child { padding-top: 0; }
+.stack h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; line-height: 1.2; }
+.tag { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sun-text); }
+.stack p:not(.tag) { color: var(--muted); }
+
+/* Contact */
+.email {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.25rem, 4.6vw, 2.1rem);
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+  max-width: none;
+}
+.copymsg { font-size: 0.88rem; color: var(--muted); }
+.details { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px 24px; }
+.details dt { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.details dd { margin: 0; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+
+@media (max-width: 899px) {
+  .pipe { grid-template-columns: minmax(0, 1fr); }
+  .step:not(:last-child)::after { content: "\2193"; right: auto; left: 50%; top: auto; bottom: -22px; transform: translateX(-50%); }
+}
+@media (max-width: 859px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 759px) {
+  .sec { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .sec > h2 { padding-top: 0; }
+}
+@media (max-width: 639px) {
+  .edu li { grid-template-columns: minmax(0, 1fr); }
+  .tech-row { grid-template-columns: minmax(0, 1fr); }
+  .areas { grid-template-columns: minmax(0, 1fr); }
+  .edu .yrs, .edu .score { padding-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}
+
+/* Cybersecurity-focused visual refresh */
+:root { --accent:#087457; --accent-ink:#ffffff; }
+:root[data-theme="dark"] { --bg:#080f17; --surface:#111e29; --ink:#eef7f4; --muted:#a4b7bd; --line:#2a404a; --accent:#68e0aa; --accent-ink:#071a13; }
+@media (prefers-color-scheme:dark) {
+ :root:not([data-theme="light"]) { --bg:#080f17; --surface:#111e29; --ink:#eef7f4; --muted:#a4b7bd; --line:#2a404a; --accent:#68e0aa; --accent-ink:#071a13; }
+}
+:root[data-theme="light"] { color-scheme:light; }
+.hero h1 { font-size:clamp(2.1rem,7.2vw,4.4rem); }
+.lead { color:var(--accent); font-weight:700; }
+.theme-toggle { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--line); border-radius:6px; min-height:36px; padding:4px 12px; cursor:pointer; }
+.availability { display:flex; gap:8px; align-items:center; font-size:.88rem; }
+.availability span { width:9px; height:9px; flex:none; border-radius:50%; background:var(--accent); }
+.area small { display:block; font:400 .86rem var(--font-body); color:var(--muted); margin-top:7px; }
+.lab-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.lab { padding:20px; border:1px solid var(--line); border-radius:10px; background:var(--surface); display:flex; flex-direction:column; gap:12px; }
+.lab h3 { font-family:var(--font-display); font-size:1.35rem; line-height:1.2; }
+.lab p:not(.tag) { color:var(--muted); }
+.lab .chips { margin-top:auto; }
+@media(max-width:639px) { .lab-grid {grid-template-columns:1fr;} .top nav {gap:8px 14px;} }
+
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="top mono">
+    <span>BNM / PORTFOLIO</span>
+    <nav aria-label="Sections">
+      <a href="#skills">Skills</a>
+      <a href="#stack">Tech stack</a>
+      <a href="#project">Projects</a>
+      <a href="#security">Security labs</a>
+      <a href="#education">Education</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" id="theme" aria-label="Switch color theme">Theme</button>
+  </div>
+
+  <header class="hero">
+    <p class="mono">B.Tech, Computer Science and Engineering &middot; 2021 &ndash; 2025</p>
+    <h1>Chodagiri Bala<br>Narasimha Murthy</h1>
+    <div class="hero-grid">
+      <div class="intro">
+        <p class="lead">Building secure and intelligent digital solutions.</p>
+        <p>Computer Science graduate exploring cybersecurity, ethical hacking, AI security and software development through authorized practice labs and academic projects.</p>
+        <p class="availability"><span aria-hidden="true"></span> Open to entry-level cybersecurity and IT opportunities</p>
+        <div class="actions">
+          <a class="btn primary" href="#project">Explore projects</a>
+          <a class="btn" href="https://www.linkedin.com/in/chodagiri-bala-naidu-515716186" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/chodagiribala" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn" href="resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+      <figure class="signal">
+        <svg id="sig" viewBox="0 0 480 300" role="img" aria-label="A wavy signal with a flattened fault region, drawn below as a grid of pixels that follows the same curve."></svg>
+        <figcaption>A signal and the same signal drawn as an image. The amber band marks a fault.</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <section class="sec" id="skills">
+    <h2>Skills</h2>
+    <div class="sec-body">
+      <div class="areas">
+        <div class="area">Cybersecurity <small>Foundational lab practice</small></div>
+        <div class="area">AI &amp; LLM Security <small>Currently learning</small></div>
+        <div class="area">Machine Learning <small>Academic project</small></div>
+        <div class="area">Software Development <small>Programming &amp; web fundamentals</small></div>
+      </div>
+      <div>
+        <p class="mono chips-label">Tools used in my project</p>
+        <ul class="chips">
+          <li>Python</li>
+          <li>OpenCV</li>
+          <li>NumPy</li>
+          <li>Matplotlib</li>
+          <li>Image Processing</li>
+          <li>CNN (e.g., VGG16)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="stack">
+    <h2>Tech stack</h2>
+    <div class="sec-body">
+      <p>Technical foundations, tools explored in authorized labs, and development platforms.</p>
+      <dl class="tech">
+        <div class="tech-row"><dt>Network security · labs</dt><dd><ul class="chips"><li>Kali Linux</li><li>Nmap</li><li>Wireshark</li><li>tcpdump</li><li>SMB enumeration</li></ul></dd></div>
+        <div class="tech-row"><dt>Vulnerability assessment · learning</dt><dd><ul class="chips"><li>Greenbone / GVM</li><li>OWASP Top 10</li></ul></dd></div>
+        <div class="tech-row"><dt>Password auditing · labs</dt><dd><ul class="chips"><li>Hashcat</li><li>John the Ripper</li></ul></dd></div>
+        <div class="tech-row"><dt>AI security · learning</dt><dd><ul class="chips"><li>LLM security</li><li>Prompt injection</li><li>Defensive testing</li></ul></dd></div>
+        <div class="tech-row"><dt>Programming</dt><dd><ul class="chips"><li>Python</li><li>SQL</li><li>HTML</li><li>CSS</li></ul></dd></div>
+        <div class="tech-row"><dt>Machine learning</dt><dd><ul class="chips"><li>CNN</li><li>VGG16</li><li>OpenCV</li><li>NumPy</li><li>Matplotlib</li></ul></dd></div>
+        <div class="tech-row"><dt>Web stack · exposure</dt><dd><ul class="chips"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>shadcn/ui</li></ul></dd></div>
+        <div class="tech-row"><dt>Database &amp; hosting · exposure</dt><dd><ul class="chips"><li>Neon</li><li>Supabase</li><li>Vercel</li><li>Cloudflare</li></ul></dd></div>
+        <div class="tech-row"><dt>Virtualization &amp; source control</dt><dd><ul class="chips"><li>VMware</li><li>Linux</li><li>GitHub</li></ul></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec" id="project">
+    <h2>Project</h2>
+    <div class="sec-body">
+      <div class="proj-head">
+        <h3>Signals to Images Transformation in Photovoltaic Fault Diagnosis</h3>
+        <p class="mono">Jan 2025 &ndash; Apr 2025</p>
+      </div>
+      <ol class="pipe" aria-label="How the system works">
+        <li class="step"><span class="k">Input</span><strong>Electrical signals</strong><span>Time-series data from PV systems</span></li>
+        <li class="step"><span class="k">Convert</span><strong>Image plots</strong><span>Grayscale and color plots</span></li>
+        <li class="step"><span class="k">Train</span><strong>CNN classifier</strong><span>Learns fault types from the images</span></li>
+        <li class="step"><span class="k">Output</span><strong>Fault type</strong><span>The fault a system is showing</span></li>
+      </ol>
+      <ul class="bullets">
+        <li>Built a system that detects faults in photovoltaic (PV) systems by turning electrical signals into images.</li>
+        <li>Used image processing to convert time-series signal data into grayscale and color plots.</li>
+        <li>Trained a convolutional neural network to classify the different fault types from those images.</li>
+        <li>Explored preprocessing refinements and hyperparameter tuning.</li>
+      </ul>
+      <div>
+        <p class="mono chips-label">Tools and technologies</p>
+        <ul class="chips">
+          <li>Python</li>
+          <li>Machine Learning</li>
+          <li>Image Processing</li>
+          <li>CNN (e.g., VGG16)</li>
+          <li>NumPy</li>
+          <li>OpenCV</li>
+          <li>Matplotlib</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="security">
+    <h2>Security labs</h2>
+    <div class="sec-body">
+      <p>Ongoing learning and planned practice. All testing is limited to systems I own or have explicit permission to assess.</p>
+      <div class="lab-grid">
+        <article class="lab"><p class="tag">01 / Learning</p><h3>Network discovery &amp; assessment</h3><p>Practicing port scanning, service enumeration and vulnerability reporting in controlled environments.</p><ul class="chips"><li>Nmap</li><li>GVM</li><li>VMware</li></ul></article>
+        <article class="lab"><p class="tag">02 / Learning</p><h3>Network traffic analysis</h3><p>Exploring packet captures, network protocols and indicators of suspicious activity.</p><ul class="chips"><li>Wireshark</li><li>tcpdump</li><li>TCP/IP</li></ul></article>
+        <article class="lab"><p class="tag">03 / Learning</p><h3>AI &amp; LLM security</h3><p>Studying prompt injection and defensive mitigations using controlled test applications.</p><ul class="chips"><li>Python</li><li>OWASP</li><li>LLM Security</li></ul></article>
+        <article class="lab"><p class="tag">04 / Planned practice</p><h3>Web application security</h3><p>Learning common web vulnerabilities and documenting safe remediation in authorized training labs.</p><ul class="chips"><li>OWASP Top 10</li><li>SQL</li><li>Input validation</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="education">
+    <h2>Education</h2>
+    <div class="sec-body">
+      <ol class="edu">
+        <li>
+          <span class="yrs">2021 &ndash; 2025</span>
+          <div>
+            <h3>B.Tech, Computer Science and Engineering</h3>
+            <p>Swarnandhra Institute of Engineering and Technology, Narasapuram</p>
+          </div>
+          <span class="score">CGPA 7.24</span>
+        </li>
+        <li>
+          <span class="yrs">2019 &ndash; 2021</span>
+          <div>
+            <h3>Intermediate, MPC</h3>
+            <p>Sri Venkateshwara Educational Society, Jangareddygudem</p>
+          </div>
+          <span class="score">75%</span>
+        </li>
+        <li>
+          <span class="yrs">2019</span>
+          <div>
+            <h3>Secondary education</h3>
+            <p>V.S.R. ZPPH School, Rajavaram</p>
+          </div>
+          <span class="score">80%</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="leadership">
+    <h2>Leadership</h2>
+    <div class="sec-body">
+      <div class="stack">
+        <article>
+          <p class="tag">Hackathon</p>
+          <h3>Nanochip Hackathon</h3>
+          <p>Competed on challenges in nanoelectronics and chip design, applying problem-solving skills and technical knowledge in a competitive setting.</p>
+        </article>
+        <article>
+          <p class="tag">Leadership</p>
+          <h3>Volunteer Coordinator</h3>
+          <p>Managed volunteer activities for community service projects, coordinating with volunteers so the work ran smoothly.</p>
+        </article>
+        <article>
+          <p class="tag">Leadership</p>
+          <h3>Team Leader</h3>
+          <p>Led a group project, coordinating tasks and managing deadlines to see it through.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <h2>Contact</h2>
+    <div class="sec-body">
+      <p class="email" id="email">Chodagiribala214@gmail.com</p>
+      <div class="actions" style="margin-top:-12px">
+        <a class="btn primary" href="mailto:Chodagiribala214@gmail.com">Send email</a>
+        <button class="btn" id="copy" type="button">Copy email</button>
+        <span class="copymsg" id="copymsg" role="status" aria-live="polite"></span>
+      </div>
+      <dl class="details">
+        <div><dt>Phone</dt><dd><a href="tel:+919963622152">+91 99636 22152</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/chodagiribala" target="_blank" rel="noopener noreferrer">github.com/chodagiribala</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/chodagiri-bala-naidu-515716186" target="_blank" rel="noopener">linkedin.com/in/chodagiri-bala-naidu-515716186</a></dd></div>
+        <div><dt>Location</dt><dd>Andhra Pradesh, India</dd></div>
+        <div><dt>Interests</dt><dd>Cybersecurity, AI security, software development</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <footer class="foot mono">
+    <span>Chodagiri Bala Narasimha Murthy</span>
+    <span>Portfolio 2026</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var theme = document.getElementById('theme');
+  var root = document.documentElement;
+  function applyTheme(value) {
+    root.dataset.theme = value;
+    theme.textContent = value === 'dark' ? 'Light mode' : 'Dark mode';
+    theme.setAttribute('aria-label', 'Switch to ' + (value === 'dark' ? 'light' : 'dark') + ' mode');
+  }
+  var chosen = 'dark';
+  try { chosen = localStorage.getItem('portfolio-theme') || 'dark'; } catch(e) {}
+  applyTheme(chosen === 'light' ? 'light' : 'dark');
+  theme.addEventListener('click', function () {
+    var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try { localStorage.setItem('portfolio-theme', next); } catch(e) {}
+  });
+  var NS = 'http://www.w3.org/2000/svg';
+  var svg = document.getElementById('sig');
+  if (svg) {
+    var el = function (name, attrs, style) {
+      var e = document.createElementNS(NS, name), k;
+      for (k in attrs) e.setAttribute(k, attrs[k]);
+      if (style) for (k in style) e.style[k] = style[k];
+      return e;
+    };
+    var W = 480, PAD = 16, N = 96, F0 = 58, F1 = 70;
+    var SIG_TOP = 28, SIG_H = 104, MID = SIG_TOP + SIG_H / 2, AMP = 46;
+    var x = function (i) { return PAD + i * (W - 2 * PAD) / (N - 1); };
+
+    var s = [], i, v, base;
+    for (i = 0; i < N; i++) {
+      base = Math.sin(2 * Math.PI * i / 24);
+      v = (i >= F0 && i <= F1) ? 0.38 * base + 0.3 * Math.sin(2 * Math.PI * i / 5.5) : base;
+      v += 0.05 * Math.sin(i * 1.9) + 0.03 * Math.sin(i * 3.7);
+      s.push(Math.max(-1, Math.min(1, v)));
+    }
+
+    var mono = { fontFamily: 'var(--font-mono)' };
+    var label = function (txt, lx, ly, color) {
+      var t = el('text', { x: lx, y: ly, 'font-size': 12 }, { fontFamily: 'var(--font-mono)', fill: color, letterSpacing: '0.08em' });
+      t.textContent = txt;
+      return t;
+    };
+
+    svg.appendChild(el('rect', { x: x(F0), y: SIG_TOP - 8, width: x(F1) - x(F0), height: SIG_H + 16 }, { fill: 'var(--sun)', opacity: 0.18 }));
+    svg.appendChild(el('line', { x1: PAD, x2: W - PAD, y1: MID, y2: MID, 'stroke-width': 1 }, { stroke: 'var(--line)' }));
+
+    var pts = [];
+    for (i = 0; i < N; i++) pts.push(x(i).toFixed(1) + ',' + (MID - s[i] * AMP).toFixed(1));
+    svg.appendChild(el('polyline', { points: pts.join(' '), fill: 'none', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, { stroke: 'var(--accent)' }));
+
+    svg.appendChild(label('SIGNAL', PAD, 14, 'var(--muted)'));
+    svg.appendChild(label('FAULT', x(F0), 14, 'var(--sun-text)'));
+
+    var AX = W / 2;
+    svg.appendChild(el('path', { d: 'M' + AX + ' 146 V164 M' + (AX - 5) + ' 158 L' + AX + ' 164 L' + (AX + 5) + ' 158', fill: 'none', 'stroke-width': 1.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, { stroke: 'var(--muted)' }));
+
+    svg.appendChild(label('IMAGE', PAD, 186, 'var(--muted)'));
+
+    var COLS = 48, ROWS = 10, GY = 194, CH = 10;
+    var cw = (W - 2 * PAD) / COLS, c, r, a, pos, d, k, fault, rect;
+    for (c = 0; c < COLS; c++) {
+      a = (s[2 * c] + s[2 * c + 1]) / 2;
+      pos = (1 - (a + 1) / 2) * (ROWS - 1);
+      fault = (2 * c >= F0 && 2 * c <= F1);
+      for (r = 0; r < ROWS; r++) {
+        d = r - pos;
+        k = Math.exp(-d * d / 2);
+        rect = el('rect', { x: (PAD + c * cw).toFixed(2), y: GY + r * CH, width: (cw - 1).toFixed(2), height: CH - 1, rx: 1 }, { fill: fault ? 'var(--sun)' : 'var(--accent)', opacity: (0.07 + 0.93 * k).toFixed(3) });
+        svg.appendChild(rect);
+      }
+    }
+  }
+
+  var btn = document.getElementById('copy');
+  var em = document.getElementById('email');
+  var msg = document.getElementById('copymsg');
+  var selectText = function () {
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(em);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+    msg.textContent = 'Selected. Use your device’s copy command.';
+  };
+  btn.addEventListener('click', function () {
+    var text = em.textContent.trim();
+    try {
+      navigator.clipboard.writeText(text).then(function () {
+        msg.textContent = 'Copied';
+      }, selectText);
+    } catch (e) {
+      selectText();
+    }
+  });
+})();
+</script>
+</body>
+</html>
