@@ -414,8 +414,24 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   </section>
 
   <section class="sec" id="project">
-    <h2>Project</h2>
+    <h2>Projects</h2>
     <div class="sec-body">
+      <article class="lab" id="cybershield-ai">
+        <p class="tag">Featured project / Live demo</p>
+        <h3>CyberShield-AI</h3>
+        <p>Defensive machine learning dashboard for classifying recorded IoT network flows as benign or malicious. Uses a histogram gradient boosting classifier trained on RT-IoT2022, with validated CSV inputs, per-flow predictions and local analyst triage notes.</p>
+        <ul class="bullets">
+          <li>Reported benchmark: 99.76% balanced accuracy on 17,687 held-out RT-IoT2022 flows (7 false positives and 16 false negatives).</li>
+          <li>Live uploaded CSV smoke test: 8 flows analyzed, 4 benign and 4 malicious predictions.</li>
+          <li>Benchmark results are dataset-specific; generalization to independent networks has not been established.</li>
+        </ul>
+        <ul class="chips"><li>Python</li><li>scikit-learn</li><li>pandas</li><li>Streamlit</li><li>Render</li></ul>
+        <div class="actions">
+          <a class="btn primary" href="https://cybershield-ai-j61i.onrender.com/" target="_blank" rel="noopener noreferrer">Launch live demo</a>
+          <a class="btn" href="https://doi.org/10.24432/C5P338" target="_blank" rel="noopener noreferrer">RT-IoT2022 dataset</a>
+        </div>
+        <p>Free hosting may take longer to start after inactivity. Use sample or authorized flow data only.</p>
+      </article>
       <div class="proj-head">
         <h3>Signals to Images Transformation in Photovoltaic Fault Diagnosis</h3>
         <p class="mono">Jan 2025 &ndash; Apr 2025</p>
